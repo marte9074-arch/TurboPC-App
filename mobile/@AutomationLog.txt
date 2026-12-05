@@ -1,0 +1,2 @@
+2026-12-04 15:32:18.517 <stdin>[4] <module> -> Find Control Timeout(10s): {Name: 'Wolki_W6_PopUp_WS6_MT6580_M_V1.0_1G_16G_V1.0.8_200901 - Personal: Microsoft Edge', ControlType: WindowControl}
+2026-12-04 15:33:24.126 <stdin>[4] <module> -> Find Control Timeout(5s): {Name: 'Descargas', ControlType: WindowControl}

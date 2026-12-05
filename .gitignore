@@ -1,0 +1,15 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+$out/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+installer/*.exe
+installer/*.msi
+mobile/keys/
+*.apk
+*.keystore
+*.jks
